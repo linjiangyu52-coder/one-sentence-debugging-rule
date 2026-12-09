@@ -1,0 +1,1 @@
+If a bug only appears in production, stop debugging the code and reproduce the environment instead — same versions, variables, and data — then change one difference at a time until it fails.
